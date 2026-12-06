@@ -1,0 +1,4 @@
+*.zip
+tensorboard_logs/
+__pycache__/
+*.pyc
